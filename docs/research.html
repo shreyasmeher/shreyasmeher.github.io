@@ -75,9 +75,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-slug','listing-section','listing-status','listing-topics','listing-with','listing-venue','listing-year','listing-doi','listing-links','listing-abstract','listing-bibtex',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-slug','listing-section','listing-status','listing-topics','listing-with','listing-venue','listing-year','listing-doi','listing-abstract','listing-bibtex','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-slug","listing-section","listing-status","listing-topics","listing-with","listing-venue","listing-year","listing-doi","listing-links","listing-abstract","listing-bibtex"],
+      searchColumns: ["listing-title","listing-slug","listing-section","listing-status","listing-topics","listing-with","listing-venue","listing-year","listing-doi","listing-abstract","listing-bibtex","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -407,6 +407,20 @@ window.Quarto = {
 <div id="listing-papers" class="quarto-listing quarto-listing-container-custom">
 <section class="pub-section" id="publications" data-section="">
 <h2 class="anchored">Publications</h2>
+<article class="pub" id="framework-laws" data-status="published" data-topics="exec">
+<h3 class="pub-title anchored"><a href="https://doi.org/10.1177/01925121261493701">Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority</a></h3>
+<div class="pub-row"><span class="status published">Published</span><span class="pub-venue">with C. Egger &amp; A. Zhelyazkova, <i>International Political Science Review</i>, 2026</span></div>
+<div class="pub-links"><a href="https://doi.org/10.1177/01925121261493701">Article</a><button type="button" class="linkish cite-btn" hidden="">Copy citation</button></div>
+<pre class="bibtex" hidden="">@article{egger2026framework,
+  title   = {Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority},
+  author  = {Egger, Clara and Meher, Shreyas and Zhelyazkova, Asya},
+  journal = {International Political Science Review},
+  year    = {2026},
+  doi     = {10.1177/01925121261493701}
+}</pre>
+<p class="pub-toast" role="status" aria-live="polite"></p>
+<details class="abstract"><summary><span>Abstract</span></summary><p>We examine executive dominance and expansion in the Netherlands, a least-likely case of executive aggrandizement given its strong coalitional governance and consensus culture. Using legislative data, we show that executive dominance over the legislative agenda and the volume of delegated lawmaking are long-standing and stable: roughly 75% of legislation consists of secondary executive acts, with no increase over our study period. What has expanded is the underlying legal technique: framework laws are an increasingly cited basis for transferring regulatory authority to individual ministers, with citations rising markedly since 2017. Weak oversight tools (motions, parliamentary questions) remain the opposition’s primary, historically stable mode of engagement, but coalition MPs have used them markedly more since 2017, reflecting tensions within fragmented coalitions. While large, diverse coalitions create internal checks against outright aggrandizement, growing reliance on framework laws represents a gradual but consequential shift in how, rather than how much, executive dominance is exercised.</p></details>
+</article>
 <article class="pub" id="extractive-vs-generative" data-status="published" data-topics="nlp">
 <h3 class="pub-title anchored"><a href="https://doi.org/10.1017/pan.2025.10027">Extractive versus Generative Language Models for Political Conflict Text Classification</a></h3>
 <div class="pub-row"><span class="status published">Published</span><span class="pub-venue">with P.T. Brandt, S. Alsarra, V. D'Orazio, D. Heintze, L. Khan, J. Osorio &amp; M. Sianan, <i>Political Analysis</i>, 2025</span></div>
@@ -456,20 +470,6 @@ window.Quarto = {
 }</pre>
 <p class="pub-toast" role="status" aria-live="polite"></p>
 <details class="abstract"><summary><span>Abstract</span></summary><p>COVID-19 has reinvigorated the policy debate for a universal healthcare system, attracting much attention on social media. In this paper, we study the online discourse of Medicare-For-All before and after COVID-19 by examining the Twitter feeds of two opposing health advocacy groups—Physicians for a National Health Program (PNHP) and Partnership for America’s Healthcare Future (P4AHCF). Our empirical results show a sharp contrast between the two interest groups’ communication strategies. PNHP showed a consistent narrative before and after the onset of COVID-19 on 11 March 2020, marked by personalized stories, references to diverse demographic groups, and a growing number of Medicare-For-All tweets. In contrast, P4AHCF showed more scientific terminology and data-centric tweets and had an inconsistent narrative with a sudden surge in positive sentiments and a complete silence on Medicare-For-All right after 11 March. The difference in communication strategies is consequential. PNHP has higher engagement with Twitter users and is more adaptive to a pandemic narrative than P4AHCF. We discuss how distinctive social media strategies can be explained by the groups’ different audiences and resources. The findings add to our understanding of healthcare advocacy campaigns on social media and the implication of a pandemic for health policy reform.</p></details>
-</article>
-<article class="pub" id="framework-laws" data-status="forthcoming" data-topics="exec">
-<h3 class="pub-title anchored"><a href="https://doi.org/10.1177/01925121261493701">Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority</a></h3>
-<div class="pub-row"><span class="status forthcoming">Forthcoming</span><span class="pub-venue">with C. Egger &amp; A. Zhelyazkova, <i>International Political Science Review</i>, 2026</span></div>
-<div class="pub-links"><a href="https://doi.org/10.1177/01925121261493701">Article</a><button type="button" class="linkish cite-btn" hidden="">Copy citation</button></div>
-<pre class="bibtex" hidden="">@article{egger2026framework,
-  title   = {Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority},
-  author  = {Egger, Clara and Meher, Shreyas and Zhelyazkova, Asya},
-  journal = {International Political Science Review},
-  year    = {2026},
-  doi     = {10.1177/01925121261493701}
-}</pre>
-<p class="pub-toast" role="status" aria-live="polite"></p>
-<details class="abstract"><summary><span>Abstract</span></summary><p>This paper examines patterns of executive dominance and expansion in the Netherlands, a least-likely case of executive aggrandizement given its strong coalitional governance and consensus culture. Drawing on a legislative dataset, our findings show that executive dominance over the legislative agenda and the overall volume of delegated lawmaking are longstanding and stable: roughly 75% of legislation takes the form of secondary executive acts, a level that does not increase over our study period. What has expanded is the legal technique underpinning this dominance: framework laws have become an increasingly cited basis for transferring regulatory authority to individual ministers, with citations of framework instruments in new executive acts rising markedly since 2017. Weak oversight tools such as motions and parliamentary questions remain the opposition's primary (and historically stable) mode of engagement, but coalition MPs have grown markedly more vocal in using these same tools since 2017, reflecting tensions within fragmented governing coalitions. While large, diverse coalitions create internal checks against outright aggrandizement, the growing reliance on framework laws as a delegation device represents a gradual but consequential shift in how, rather than how much, executive dominance is exercised.</p></details>
 </article>
 <article class="pub" id="selective-scrutiny" data-status="conditional" data-topics="exec">
 <h3 class="pub-title anchored">Selective Scrutiny: Single-Party Majority and the Strategic Withdrawal of Parliamentary Oversight in India</h3>

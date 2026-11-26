@@ -5,6 +5,25 @@
 # abstract is HTML: the published abstract (from Crossref) for published papers, the author's own text otherwise.
 # bibtex only for papers with a DOI (from doi.org, cleaned by hand).
 
+- title: "Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority"
+  slug: framework-laws
+  section: publications
+  status: published
+  topics: [exec]
+  with: "with C. Egger & A. Zhelyazkova"
+  venue: "International Political Science Review"
+  year: "2026"
+  doi: "10.1177/01925121261493701"
+  abstract: "We examine executive dominance and expansion in the Netherlands, a least-likely case of executive aggrandizement given its strong coalitional governance and consensus culture. Using legislative data, we show that executive dominance over the legislative agenda and the volume of delegated lawmaking are long-standing and stable: roughly 75% of legislation consists of secondary executive acts, with no increase over our study period. What has expanded is the underlying legal technique: framework laws are an increasingly cited basis for transferring regulatory authority to individual ministers, with citations rising markedly since 2017. Weak oversight tools (motions, parliamentary questions) remain the opposition’s primary, historically stable mode of engagement, but coalition MPs have used them markedly more since 2017, reflecting tensions within fragmented coalitions. While large, diverse coalitions create internal checks against outright aggrandizement, growing reliance on framework laws represents a gradual but consequential shift in how, rather than how much, executive dominance is exercised."
+  bibtex: |
+    @article{egger2026framework,
+      title   = {Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority},
+      author  = {Egger, Clara and Meher, Shreyas and Zhelyazkova, Asya},
+      journal = {International Political Science Review},
+      year    = {2026},
+      doi     = {10.1177/01925121261493701}
+    }
+
 - title: "Extractive versus Generative Language Models for Political Conflict Text Classification"
   slug: extractive-vs-generative
   section: publications
@@ -76,25 +95,6 @@
       pages   = {223},
       year    = {2025},
       doi     = {10.3390/bs15020223}
-    }
-
-- title: "Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority"
-  slug: framework-laws
-  section: publications
-  status: forthcoming
-  topics: [exec]
-  with: "with C. Egger & A. Zhelyazkova"
-  venue: "International Political Science Review"
-  year: "2026"
-  doi: "10.1177/01925121261493701"
-  abstract: "This paper examines patterns of executive dominance and expansion in the Netherlands, a least-likely case of executive aggrandizement given its strong coalitional governance and consensus culture. Drawing on a legislative dataset, our findings show that executive dominance over the legislative agenda and the overall volume of delegated lawmaking are longstanding and stable: roughly 75% of legislation takes the form of secondary executive acts, a level that does not increase over our study period. What has expanded is the legal technique underpinning this dominance: framework laws have become an increasingly cited basis for transferring regulatory authority to individual ministers, with citations of framework instruments in new executive acts rising markedly since 2017. Weak oversight tools such as motions and parliamentary questions remain the opposition's primary (and historically stable) mode of engagement, but coalition MPs have grown markedly more vocal in using these same tools since 2017, reflecting tensions within fragmented governing coalitions. While large, diverse coalitions create internal checks against outright aggrandizement, the growing reliance on framework laws as a delegation device represents a gradual but consequential shift in how, rather than how much, executive dominance is exercised."
-  bibtex: |
-    @article{egger2026framework,
-      title   = {Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority},
-      author  = {Egger, Clara and Meher, Shreyas and Zhelyazkova, Asya},
-      journal = {International Political Science Review},
-      year    = {2026},
-      doi     = {10.1177/01925121261493701}
     }
 
 - title: "Selective Scrutiny: Single-Party Majority and the Strategic Withdrawal of Parliamentary Oversight in India"
