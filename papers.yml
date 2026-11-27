@@ -5,6 +5,14 @@
 # abstract is HTML: the published abstract (from Crossref) for published papers, the author's own text otherwise.
 # bibtex only for papers with a DOI (from doi.org, cleaned by hand).
 
+- title: "Selective Scrutiny: Single-Party Majority and the Strategic Withdrawal of Parliamentary Oversight in India"
+  slug: selective-scrutiny
+  section: publications
+  status: forthcoming
+  topics: [exec]
+  venue: "The Journal of Legislative Studies"
+  abstract: "That executive aggrandizement proceeds through legal, procedural channels is well established. This paper asks whether governments that withdraw legislative scrutiny do so indiscriminately, or target the legislation that expands their own power. I develop a theory of strategic procedural aggrandizement for parliamentary systems in which scrutiny is discretionary to the government, and test it by linking 653 Indian parliamentary bills (2009–2026) to the full text of the statutes they became, each scored with a 316-phrase dictionary of executive aggrandizement. Under coalition government, scrutiny tracked stakes: power-expanding bills were referred to committee more often and passed more slowly. Under the single-party majority since 2014, this relationship inverted. Committee referral fell from 74% to 17%, median passage time from 255 to 18 days, and the most aggrandizing statutes cleared parliament in days. The pattern is institutional, not ideological: scrutiny recovered when the majority shrank in 2024. The mechanism generalizes to Westminster-heritage parliaments."
+
 - title: "Framework Laws and Fading Oversight: How the Dutch Executive Expanded Its Lawmaking Authority"
   slug: framework-laws
   section: publications
@@ -96,14 +104,6 @@
       year    = {2025},
       doi     = {10.3390/bs15020223}
     }
-
-- title: "Selective Scrutiny: Single-Party Majority and the Strategic Withdrawal of Parliamentary Oversight in India"
-  slug: selective-scrutiny
-  section: publications
-  status: conditional
-  topics: [exec]
-  venue: "The Journal of Legislative Studies"
-  abstract: "That executive aggrandizement proceeds through legal, procedural channels is well established. This paper asks whether governments that withdraw legislative scrutiny do so indiscriminately, or target the legislation that expands their own power. I develop a theory of strategic procedural aggrandizement for parliamentary systems in which scrutiny is discretionary to the government, and test it by linking 653 Indian parliamentary bills (2009–2026) to the full text of the statutes they became, each scored with a 316-phrase dictionary of executive aggrandizement. Under coalition government, scrutiny tracked stakes: power-expanding bills were referred to committee more often and passed more slowly. Under the single-party majority since 2014, this relationship inverted. Committee referral fell from 74% to 17%, median passage time from 255 to 18 days, and the most aggrandizing statutes cleared parliament in days. The pattern is institutional, not ideological: scrutiny recovered when the majority shrank in 2024. The mechanism generalizes to Westminster-heritage parliaments."
 
 - title: "Preferential Delegation: How Rulemaking Authority Concentrates in the Dutch Law-to-Regulation Network"
   slug: preferential-delegation
