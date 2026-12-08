@@ -5,7 +5,7 @@
 # abstract is HTML: the published abstract (from Crossref) for published papers, the author's own text otherwise.
 # bibtex only for papers with a DOI (from doi.org, cleaned by hand).
 
-- title: "Selective Scrutiny: Single-Party Majority and the Strategic Withdrawal of Parliamentary Oversight in India"
+- title: "Selective Scrutiny: Executive Aggrandizement and the Withdrawal of Committee Referral under Single-Party Majority in India"
   slug: selective-scrutiny
   section: publications
   status: forthcoming
