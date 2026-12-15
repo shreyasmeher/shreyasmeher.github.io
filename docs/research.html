@@ -75,9 +75,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-slug','listing-section','listing-status','listing-topics','listing-venue','listing-abstract','listing-with','listing-year','listing-doi','listing-bibtex','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-slug','listing-section','listing-status','listing-topics','listing-venue','listing-year','listing-doi','listing-abstract','listing-bibtex','listing-with','listing-links',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-slug","listing-section","listing-status","listing-topics","listing-venue","listing-abstract","listing-with","listing-year","listing-doi","listing-bibtex","listing-links"],
+      searchColumns: ["listing-title","listing-slug","listing-section","listing-status","listing-topics","listing-venue","listing-year","listing-doi","listing-abstract","listing-bibtex","listing-with","listing-links"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -407,10 +407,18 @@ window.Quarto = {
 <div id="listing-papers" class="quarto-listing quarto-listing-container-custom">
 <section class="pub-section" id="publications" data-section="">
 <h2 class="anchored">Publications</h2>
-<article class="pub" id="selective-scrutiny" data-status="forthcoming" data-topics="exec">
-<h3 class="pub-title anchored">Selective Scrutiny: Executive Aggrandizement and the Withdrawal of Committee Referral under Single-Party Majority in India</h3>
-<div class="pub-row"><span class="status forthcoming">Forthcoming</span><span class="pub-venue"><i>The Journal of Legislative Studies</i></span></div>
-<div class="pub-links"></div>
+<article class="pub" id="selective-scrutiny" data-status="published" data-topics="exec">
+<h3 class="pub-title anchored"><a href="https://doi.org/10.1080/13572334.2026.2776885">Selective Scrutiny: Executive Aggrandisement and the Withdrawal of Committee Referral under Single-Party Majority in India</a></h3>
+<div class="pub-row"><span class="status published">Published</span><span class="pub-venue"><i>The Journal of Legislative Studies</i>, 2026</span></div>
+<div class="pub-links"><a href="https://doi.org/10.1080/13572334.2026.2776885">Article</a><button type="button" class="linkish cite-btn" hidden="">Copy citation</button></div>
+<pre class="bibtex" hidden="">@article{meher2026selective,
+  title   = {Selective scrutiny: Executive aggrandisement and the withdrawal of committee referral under single-party majority in India},
+  author  = {Meher, Shreyas},
+  journal = {The Journal of Legislative Studies},
+  pages   = {1--22},
+  year    = {2026},
+  doi     = {10.1080/13572334.2026.2776885}
+}</pre>
 <p class="pub-toast" role="status" aria-live="polite"></p>
 <details class="abstract"><summary><span>Abstract</span></summary><p>That executive aggrandizement proceeds through legal, procedural channels is well established. This paper asks whether governments that withdraw legislative scrutiny do so indiscriminately, or target the legislation that expands their own power. I develop a theory of strategic procedural aggrandizement for parliamentary systems in which scrutiny is discretionary to the government, and test it by linking 653 Indian parliamentary bills (2009–2026) to the full text of the statutes they became, each scored with a 316-phrase dictionary of executive aggrandizement. Under coalition government, scrutiny tracked stakes: power-expanding bills were referred to committee more often and passed more slowly. Under the single-party majority since 2014, this relationship inverted. Committee referral fell from 74% to 17%, median passage time from 255 to 18 days, and the most aggrandizing statutes cleared parliament in days. The pattern is institutional, not ideological: scrutiny recovered when the majority shrank in 2024. The mechanism generalizes to Westminster-heritage parliaments.</p></details>
 </article>
